@@ -47,11 +47,23 @@ Bachelor of Science in Supply Chain Management
 06/2021 - 04/2023
 
 - Delivered an exceptional guest experience by focusing on detail-oriented service
-- Greeted customers, anwsered questions, and recommended specials to enhance sales
+- Greeted customers, answered questions, and recommended specials to enhance sales
 - Resolved on the spot issues effectively to maintain service flow
 
 ## Projects
 
+### OM 621 – Transportation Cost Estimation and Forecasting
+
+[View Project](https://dholguin10.github.io/OM621/) · [Repository](https://github.com/dholguin10/OM621-Assignments)
+
+### OM 620 – Safety Stock Analysis
+
+[View Project](https://dholguin10.github.io/OM620/) · [Repository](https://github.com/dholguin10/OM620)
+
 ### E-Portfolio Creation Guide
 
-[View Guide](portfolio-guide/)
+[View Guide](https://dholguin10.github.io/portfolio-guide/)
+
+---
+
+Live site: [dholguin10.github.io](https://dholguin10.github.io)
