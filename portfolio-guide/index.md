@@ -1,6 +1,6 @@
 # How I created my E-Portfolio 
 
-## Introduction                                                                                                   · [Back to home](../)
+## Introduction                                                                                              
 In this section I am going to guide you through how I made my e-portfolio step by step to highlight my understanding and knowledge.   
 ## Creating the Repository
 I started by creating a GitHub account, and in class we went step by step through how to create a repository. I created a repository to house all of the work we have done in class and to showcase my knowledge and understanding of the concepts we have learned.
