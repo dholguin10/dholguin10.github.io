@@ -1,10 +1,27 @@
-[Linkedin]((https://www.linkedin.com/in/diego-holguin-796466225/))
+[LinkedIn](https://www.linkedin.com/in/diego-holguin-796466225/)
 
 # About Me
 
 ## Summary
 
 Dedicated professional with strong customer service and multitasking skills. Proven ability to enhance guest experiences while maintaining composure in high-pressure environments. Technical proficiency in software and point-of-sale systems supports efficient operations and customer engagement.
+
+## Projects
+
+### OM 621 – Transportation Cost Estimation and Forecasting
+Python and Power BI analysis of 209,000 shipments, with a 12-month transportation cost forecast.
+
+[View Project](OM621/)
+
+### OM 620 – Safety Stock Analysis
+Data cleaning and safety stock calculations in Python for a large set of company orders.
+
+[View Project](OM620/)
+
+### E-Portfolio Creation Guide
+A step-by-step guide to how I built this website with GitHub Pages.
+
+[View Guide](portfolio-guide/)
 
 ## Skills 
 
@@ -40,7 +57,7 @@ Dedicated professional with strong customer service and multitasking skills. Pro
 ### _06/2021 - 04/2023_
 
 1. Delivered an exceptional guest experience by focusing on detail-oriented service
-2. Greeted customers, anwsered questions, and recommended specials to enhance sales
+2. Greeted customers, answered questions, and recommended specials to enhance sales
 3. Resolved on the spot issues effectively to maintain service flow
 
    
@@ -57,13 +74,3 @@ Dedicated professional with strong customer service and multitasking skills. Pro
 ### Palomar Community College | San Marcos, CA
 ### **Associate of Science in Business Administration**
 ### _2026_
-
-## Projects
-
-### E-Portfolio Creation Guide
-
-[View Guide](portfolio-guide/)
-
-### OM 620 – Safety Stock Analysis
-
-[View Project](OM620/)
