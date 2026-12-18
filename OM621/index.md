@@ -1,6 +1,6 @@
 # OM 621 Assignments: Transportation Cost Estimation and Forecasting
 
-[View the full repository on GitHub](https://github.com/dholguin10/OM621-Assignments) · [Back to home](../)
+[View the full repository on GitHub](https://github.com/dholguin10/OM621-Assignments) 
 
 **Diego Holguin · OM 621 · Fall 2026**
 
