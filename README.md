@@ -12,7 +12,7 @@ Master of Science in Supply Chain Analytics
 
 ### California State University San Marcos
 
-Bachelor of Science in Supply Chain Management
+Bachelor of Finance
 
 ## Skills
 
